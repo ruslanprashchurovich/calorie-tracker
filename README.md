@@ -18,10 +18,10 @@ A Python web application built with Streamlit that estimates the nutritional val
 
 1. **Clone the repository:**
 
-   ```bash
-   git clone [https://github.com/ruslanprashchurovich/calorie-tracker.git](https://github.com/ruslanprashchurovich/calorie-tracker.git)
-   cd calorie-tracker
-   ```
+```bash
+git clone https://github.com/ruslanprashchurovich/calorie-tracker.git
+cd calorie-tracker
+```
 
 2. **Create a virtual environment (Recommended):**
 
